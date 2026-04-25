@@ -1,0 +1,152 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f7fb;
+  --panel: #ffffff;
+  --text: #14213d;
+  --sub: #4a587a;
+  --accent: #2f6fed;
+  --accent-hover: #1f56c5;
+  --border: #d9e1f2;
+  --shadow: 0 8px 24px rgba(20, 33, 61, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+  background: radial-gradient(circle at top, #e8eefb, var(--bg) 45%);
+  color: var(--text);
+}
+
+.search-ui {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2.5rem 1.2rem 3.5rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.badge {
+  display: inline-block;
+  margin: 0;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background-color: #dfe9ff;
+  color: #254db7;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0.7rem 0 0.5rem;
+  font-size: clamp(1.5rem, 3.6vw, 2.4rem);
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--sub);
+}
+
+.search-box,
+section {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.search-box label {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 0.55rem;
+}
+
+.search-row {
+  display: flex;
+  gap: 0.65rem;
+}
+
+input[type="search"] {
+  flex: 1;
+  border: 1px solid #bcc9e4;
+  border-radius: 10px;
+  padding: 0.8rem 0.9rem;
+  font-size: 1rem;
+}
+
+button,
+.home-link {
+  border-radius: 10px;
+  border: 0;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.72rem 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+button:hover,
+.home-link:hover {
+  background: var(--accent-hover);
+}
+
+h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.05rem;
+}
+
+.engine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 0.85rem;
+}
+
+.engine-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.9rem;
+  background: #f9fbff;
+}
+
+.engine-card h3 {
+  margin: 0 0 0.35rem;
+}
+
+.description {
+  min-height: 2.6rem;
+  margin: 0 0 0.85rem;
+  color: var(--sub);
+}
+
+.actions {
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.history-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--sub);
+}
+
+.history-list li {
+  margin-bottom: 0.35rem;
+}
+
+@media (max-width: 640px) {
+  .search-row {
+    flex-direction: column;
+  }
+}
